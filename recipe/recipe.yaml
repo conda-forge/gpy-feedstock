@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: GPy
-  version: "1.15.0"
-  sha256: 5f47700d7a1d6154367bad3f84c0482b8817713d94d5c128495aa9180d7349ec
+  version: "1.16.0"
+  sha256: 506fe791b99ad547e4220169a9372c184ea5a536cef6e59cae6b5f14519d9808
 
 package:
   name: ${{ name|lower }}
